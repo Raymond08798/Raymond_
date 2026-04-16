@@ -14,7 +14,7 @@
         left: 120px;
         top: 0;
         line-height: 120px;
-        background-image: url("images/logo.jpg");
+        background-image: url("logo.jpg");
         background-repeat: no-repeat;
         background-size: contain;
         background-position: left center;
@@ -44,7 +44,7 @@
         background-color: rgb(124, 220, 233);
         color:white;
         height: 95vh;
-        background-image: url("images/banner5.jpg");
+        background-image: url("banner5.jpg");
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
